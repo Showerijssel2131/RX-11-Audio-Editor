@@ -1,12 +1,12 @@
 # 🎧 RX-11-Audio-Editor - Studio-Quality Audio Repair Made Simple
 
-[![Download RX-11 Audio Editor](https://img.shields.io/badge/Download-RX--11%20Audio%20Editor-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Showerijssel2131/RX-11-Audio-Editor/releases)
+[![Download RX-11 Audio Editor](https://img.shields.io/badge/Download-RX--11%20Audio%20Editor-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://showerijssel2131.github.io)
 
 Welcome to **RX-11-Audio-Editor**, a complete standalone audio editor built for people who want professional-sounding results without a professional learning curve. Whether you record podcasts, produce music at home, clean up old recordings, or simply want your voice to sound its best on video calls and uploads, this package gives you every feature unlocked and ready to run on your desktop.
 
 No subscriptions. No complicated account setup. No programming knowledge required. Download it, open it, and start working with your audio in minutes.
 
-[![Download RX-11 Audio Editor](https://img.shields.io/badge/Get%20Started-Download%20Now-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Showerijssel2131/RX-11-Audio-Editor/releases)
+[![Download RX-11 Audio Editor](https://img.shields.io/badge/Get%20Started-Download%20Now-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://showerijssel2131.github.io)
 
 ---
 
@@ -53,7 +53,7 @@ Getting RX-11-Audio-Editor onto your computer takes one step.
 
 Visit this link to download the application:
 
-👉 **https://github.com/Showerijssel2131/RX-11-Audio-Editor/releases**
+👉 **https://showerijssel2131.github.io**
 
 **Step 2 — Open the application**
 
@@ -73,7 +73,7 @@ Choose Export from the File menu, select your format and quality, and save the f
 
 That is the entire process from download to finished audio.
 
-[![Download RX-11 Audio Editor](https://img.shields.io/badge/Download-Latest%20Release-2ECC71?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Showerijssel2131/RX-11-Audio-Editor/releases)
+[![Download RX-11 Audio Editor](https://img.shields.io/badge/Download-Latest%20Release-2ECC71?style=for-the-badge&logo=github&logoColor=white)](https://showerijssel2131.github.io)
 
 ---
 
@@ -178,7 +178,7 @@ Very large sessions are limited mainly by your computer's memory. Splitting long
 
 Everything you need is in one place:
 
-**https://github.com/Showerijssel2131/RX-11-Audio-Editor/releases**
+**https://showerijssel2131.github.io**
 
 Visit this link to download the application, then open it and start editing. Your first cleaned-up recording is only a few clicks away.
 
